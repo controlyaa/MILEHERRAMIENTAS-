@@ -1,7 +1,8 @@
-<!doctype html><html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><title>Mile Herramientas</title><meta name="claude:search" content="Vista previa de una página de ferretería: intro con una historia, catálogo de herramientas con pedidos por WhatsApp y una persecución animada de noche con sirena.">
+<!doctype html><html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><title>Mile Herramientas</title>
 <link href="https://fonts.googleapis.com/css2?family=Anton&family=Libre+Baskerville:ital,wght@0,400;0,700;1,400&family=Barlow:wght@400;600;800&display=swap" rel="stylesheet">
 <style>
 *{box-sizing:border-box}
+[hidden]{display:none!important}
 body{margin:0;font:16px/1.5 Barlow,system-ui,sans-serif;background:#eceae4;color:#15171c;position:relative;overflow-x:hidden;padding-bottom:80px;transition:background .8s,color .8s}
 header{background:#ffc800;color:#15171c;padding:34px 18px 28px;border-bottom:12px solid;border-image:repeating-linear-gradient(135deg,#15171c 0 14px,#ffc800 14px 28px) 12}
 h1{font:clamp(48px,16vw,92px)/1.05 Anton,Impact,sans-serif;margin:0 0 10px;text-transform:uppercase}
@@ -77,6 +78,10 @@ body.leyendo{padding:0;background:#1a0f08}body.leyendo>header,body.leyendo>main,
 <svg id="avion" viewBox="0 0 260 120"><path d="M205 55L235 10H252L245 62Z" fill="url(#r)"/><path d="M8 68Q18 38 70 36H215Q250 44 252 62Q235 84 190 86H50Q14 84 8 68Z" fill="url(#m)" stroke="#333b46" stroke-width="2"/><path d="M28 50Q40 40 62 40V54H24Z" fill="url(#k)"/><g fill="#a9d4f0" stroke="#333b46"><circle cx="85" cy="55" r="6"/><circle cx="106" cy="55" r="6"/><circle cx="180" cy="55" r="6"/></g><rect x="125" y="48" width="24" height="36" rx="5" fill="#15171c"/><path d="M118 70L190 108H212L170 68Z" fill="url(#m)" stroke="#333b46"/><g fill="#111"><circle cx="70" cy="100" r="9"/><circle cx="160" cy="100" r="9"/></g><path d="M70 86V98M160 86V98" stroke="#333" stroke-width="4"/><text x="162" y="46" text-anchor="middle" font-family="Arial" font-size="12" font-weight="800" letter-spacing="2" fill="#0b5a3c">AITALIA</text></svg>
 <div id="globo">¡Vení, Enrique, acá tenés el Chicho!</div></div>
 <script>
+onerror=(m,s,l)=>alert('Error: '+m+' (línea '+l+')');
+onload=()=>{if(!document.querySelector('.it'))alert('El código está incompleto o no se ejecutó')};
+</script>
+<script>
 const $=s=>document.querySelector(s),todos=s=>document.querySelectorAll(s);
 const g=(f,d)=>`<path fill="url(#${f})" stroke="#15171c" stroke-width="1.5" stroke-linejoin="round" d="${d}"/>`;
 const l=(c,w,d)=>`<path fill="none" stroke="${c}" stroke-width="${w}" stroke-linecap="round" stroke-linejoin="round" d="${d}"/>`;
@@ -128,4 +133,4 @@ function arder(){if(!$('#intro'))return;const w=innerWidth,h=innerHeight;if(cv.w
 if(gl&&!calmo){gl.viewport(0,0,w,h);gl.clearColor(0,0,0,0);gl.clear(gl.COLOR_BUFFER_BIT);
 if(quema||scrollY>15){const k=quema?(performance.now()-quema)/1800:0;
 gl.uniform1f(U.t,performance.now()/1000%600);gl.uniform1f(U.q,quema?1:0);
-gl.uniform1f(U.b,quema?k*(h+120)-30:h-120);gl.unifor
+gl.uniform1f(U.b,quema?k*(h+120)-30:h-120);gl.u
