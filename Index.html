@@ -1,0 +1,185 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Mile Herramientas</title>
+<meta name="claude:search" content="Página de una ferretería en San Justo con precios de herramientas, comentarios, WhatsApp, mapa y un perro salchicha que persigue una pelotita.">
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@700;800&family=Inter:wght@400;600&display=swap">
+<style>
+:root{--bg:#eef0f2;--card:#fff;--fg:#14181d;--mute:#5a626c;--acc:#ffd000;--a2:#ff5a1f;--ink:#14181d;--line:#dde0da}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#101317;--card:#1a1f26;--fg:#f2f3f0;--mute:#a2abb6;--line:#2c333d;color-scheme:dark}}
+:root[data-theme="dark"]{--bg:#101317;--card:#1a1f26;--fg:#f2f3f0;--mute:#a2abb6;--line:#2c333d;color-scheme:dark}
+*{box-sizing:border-box}html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--fg);font:16px/1.5 Inter,system-ui,sans-serif}
+.w{max-width:1040px;margin:auto;padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px))}
+h1,h2,.precio,.logo{font-family:"Barlow Condensed",Impact,sans-serif;text-transform:uppercase;line-height:1;margin:0}
+header{background:linear-gradient(135deg,#0b0d10,#1f2a37 55%,#c2410c);color:#fff}
+nav{display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap;padding-block:14px}
+.logo{font-size:26px}.logo b{color:var(--acc)}
+nav a{color:#fff;text-decoration:none;margin-right:12px;font-size:14px}
+.hero{padding-block:36px 44px}h1{font-size:clamp(48px,13vw,110px)}h1 span{color:var(--acc);display:block}
+.hero p{max-width:44ch;color:#fff}
+.franja{height:14px;background:repeating-linear-gradient(-45deg,#ffc400 0 18px,#14181d 18px 36px)}
+.btn{display:inline-block;border:0;border-radius:6px;padding:11px 18px;font:600 15px Inter,system-ui,sans-serif;text-decoration:none;cursor:pointer;background:var(--acc);color:#14181d}
+.wa{background:#25d366;color:#06240f}
+section{padding-block:36px 8px}h2{font-size:40px;margin-bottom:18px}h2::after{content:"";display:block;width:80px;height:6px;border-radius:6px;margin-top:8px;background:linear-gradient(90deg,#ff5a1f,#ffd000)}
+.grid{display:grid;gap:16px;grid-template-columns:repeat(auto-fill,minmax(220px,1fr))}
+.p{background:var(--card);border:1px solid var(--line);border-radius:12px;overflow:hidden;display:flex;flex-direction:column;transition:transform .2s}
+.p:hover{transform:translateY(-4px)}
+.foto{background:#e9ebe6;aspect-ratio:4/3;display:grid;place-items:center}.foto svg,.foto img{width:100%;height:100%;object-fit:contain}
+.info{padding:14px;display:flex;flex-direction:column;gap:8px;flex:1}.info h3{margin:0;font-size:16px}
+.precio{font-size:36px;margin-top:auto;color:var(--a2)}
+.p:nth-child(3n+1) .foto{background:linear-gradient(135deg,#ffd766,#e8a200)}.p:nth-child(3n+2) .foto{background:linear-gradient(135deg,#cfd8e3,#8a9bb0)}.p:nth-child(3n) .foto{background:linear-gradient(135deg,#b9c2a0,#7d8a5f)}
+.cinta{background:#14181d;color:#ffd000;overflow:hidden;white-space:nowrap;padding:8px 0;font-weight:600}.cinta span{display:inline-block;animation:corre 18s linear infinite}@keyframes corre{to{transform:translateX(-50%)}}
+#buscar{max-width:360px;margin-bottom:16px}
+.pasos{display:grid;gap:12px;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));padding:0;list-style:none;counter-reset:n}.pasos li{counter-increment:n;background:var(--card);border-radius:12px;padding:16px;border:2px solid var(--a2)}.pasos li::before{content:counter(n);display:block;font:800 40px "Barlow Condensed",sans-serif;color:var(--a2)}
+#intro{position:fixed;inset:0;z-index:50;display:grid;place-content:center;text-align:center;cursor:pointer;color:#fff;background:linear-gradient(135deg,#0b0d10,#1f2a37 55%,#c2410c);animation:chau .6s 2.6s forwards}
+#intro .logo{font-size:clamp(52px,15vw,120px);animation:entra .8s both}#intro .logo b{display:block}#intro i{font-style:normal;font-size:64px;display:block;animation:gira 1.6s ease-in-out infinite}
+@keyframes chau{to{opacity:0;visibility:hidden}}@keyframes entra{from{transform:scale(.3);opacity:0}}@keyframes gira{50%{transform:rotate(35deg)}}
+form{display:grid;gap:10px;max-width:520px}
+input,textarea{font:inherit;padding:11px;border-radius:8px;border:1px solid var(--line);background:var(--card);color:var(--fg);width:100%}
+.com{background:var(--card);border:1px solid var(--line);border-radius:8px;padding:10px 14px;margin-top:10px;max-width:520px;overflow-wrap:anywhere}
+footer{background:#14181d;color:#fff;margin-top:44px;padding-block:28px 110px}
+#flota{position:fixed;right:14px;bottom:calc(14px + env(safe-area-inset-bottom,0px));z-index:30;border-radius:40px;box-shadow:0 6px 18px #0005}
+#pausa{position:fixed;left:14px;bottom:calc(14px + env(safe-area-inset-bottom,0px));z-index:30;background:#14181d;color:#fff;font-size:13px;padding:9px 12px}
+#perro,#pelota{position:fixed;left:0;top:0;z-index:20;pointer-events:none;will-change:transform}
+#perro{width:120px;height:75px}#pelota{width:26px;height:26px;pointer-events:auto;cursor:pointer}
+.pata{transform-box:fill-box;transform-origin:50% 10%;animation:paso .3s infinite alternate}.pata.b{animation-delay:-.3s}
+.cola{transform-box:fill-box;transform-origin:100% 100%;animation:paso .2s infinite alternate}
+@keyframes paso{from{transform:rotate(-24deg)}to{transform:rotate(24deg)}}
+.quieto .pata,.quieto .cola{animation:none}
+@media (prefers-reduced-motion:reduce){#intro{display:none}.cinta span{animation:none}html{scroll-behavior:auto}.p{transition:none}}
+</style>
+</head>
+<body>
+
+<div id="intro"><i aria-hidden="true">🔧</i><div class="logo">Mile <b>Herramientas</b></div><p>San Justo · tocá para entrar</p></div>
+<header>
+ <div class="w"><nav><div class="logo">Mile <b>Herramientas</b></div><div><a href="#productos">Productos</a><a href="#comentarios">Comentarios</a><a href="#ubicacion">Ubicación</a></div></nav>
+ <div class="hero"><h1>Todo para<span>laburar</span></h1><p>Herramientas para el taller, la obra y la casa. Estamos en San Justo. Consultanos por WhatsApp.</p><a class="btn" href="#productos">Ver precios</a></div></div>
+ <div class="franja"></div>
+</header>
+<div class="cinta" aria-hidden="true"><span>🔨 Herramientas en San Justo · 💬 Pedí por WhatsApp · 🧰 Taller, obra y casa · 🔨 Herramientas en San Justo · 💬 Pedí por WhatsApp · 🧰 Taller, obra y casa · 🔨 Herramientas en San Justo · 💬 Pedí por WhatsApp · 🧰 Taller, obra y casa · 🔨 Herramientas en San Justo · 💬 Pedí por WhatsApp · 🧰 Taller, obra y casa · </span></div>
+<main class="w">
+ <section id="productos"><h2>Productos</h2><input id="buscar" type="search" placeholder="🔎 Buscar herramienta" aria-label="Buscar herramienta"><div class="grid" id="lista"></div></section>
+ <section><h2>Cómo comprar</h2><ol class="pasos"><li>Elegí tu herramienta.</li><li>Tocá “Pedir por WhatsApp”.</li><li>Coordinamos el pago y la entrega.</li></ol></section>
+ <section id="comentarios"><h2>Comentarios</h2>
+  <form id="f"><input id="nombre" maxlength="40" placeholder="Tu nombre" aria-label="Tu nombre" required><textarea id="texto" maxlength="400" rows="3" placeholder="Dejanos tu comentario" aria-label="Comentario" required></textarea><button class="btn">Publicar</button><div id="aviso" role="status"></div></form>
+  <div id="coms"></div></section>
+ <section id="ubicacion"><h2>Dónde estamos</h2><p>San Justo, La Matanza, Buenos Aires.</p>
+  <a class="btn" target="_blank" rel="noopener" href="https://www.google.com/maps/search/?api=1&query=San+Justo%2C+La+Matanza%2C+Buenos+Aires">Abrir en Google Maps</a></section>
+</main>
+<footer><div class="w"><div class="logo">Mile <b>Herramientas</b></div><p>San Justo, Buenos Aires</p></div></footer>
+<a class="btn wa" id="flota" target="_blank" rel="noopener">WhatsApp</a>
+<button class="btn" id="pausa">Pausar perrito</button>
+
+<svg id="perro" viewBox="0 0 160 100" aria-hidden="true">
+ <path class="cola" d="M32 50Q12 46 8 24" fill="none" stroke="#6b3a1c" stroke-width="7" stroke-linecap="round"/>
+ <g stroke="#5a2f15" stroke-width="10" stroke-linecap="round"><path class="pata" d="M42 68v18"/><path class="pata b" d="M58 70v17"/><path class="pata b" d="M100 70v17"/><path class="pata" d="M114 68v18"/></g>
+ <rect x="26" y="40" width="102" height="36" rx="18" fill="#8b4a22"/>
+ <path d="M106 52Q110 22 134 24Q150 26 150 40L158 46Q160 54 150 56L128 60Q112 66 106 52Z" fill="#8b4a22"/>
+ <path d="M122 30Q108 32 110 56Q114 66 124 56Z" fill="#5a2f15"/>
+ <circle cx="138" cy="37" r="3.5" fill="#111"/><circle cx="156" cy="48" r="5" fill="#111"/>
+ <path d="M112 62l18-4" stroke="#e0322b" stroke-width="5"/>
+</svg>
+<svg id="pelota" viewBox="0 0 26 26" role="button" aria-label="Tirar la pelotita"><circle cx="13" cy="13" r="12" fill="#c8e838" stroke="#6d8512"/><path d="M4 5Q14 13 4 21M22 5Q12 13 22 21" fill="none" stroke="#fff" stroke-width="2"/></svg>
+<script>
+// ===== CAMBIÁ ACÁ =====
+const WHATSAPP = "";  // tu número, ej: "5491122334455"
+// Para usar una foto real: agregá el nombre del archivo como 4º dato, ej: "pinzas.jpg"
+const PRODUCTOS = [
+ ["Caja de herramientas con tubos", 40000, "caja"],
+ ["Blíster de destornilladores", 25000, "destor"],
+ ["Blíster de pinzas", 30000, "pinza"],
+ ["Vincha minera con luz LED", 12000, "vincha"],
+ ["Juego de llaves combinadas", 28000, "llave"],
+ ["Martillo carpintero", 9000, "martillo"],
+ ["Cinta métrica 5 m", 6500, "cinta"],
+ ["Nivel de burbuja", 8000, "nivel"],
+ ["Taladro percutor", 85000, "taladro"],
+ ["Amoladora angular", 70000, "amol"]
+];
+const r=(x,y,w,h,c,q=4)=>`<rect x="${x}" y="${y}" width="${w}" height="${h}" rx="${q}" fill="${c}"/>`;
+const c=(x,y,q,f)=>`<circle cx="${x}" cy="${y}" r="${q}" fill="${f}"/>`;
+const l=(d,col,w)=>`<path d="${d}" fill="none" stroke="${col}" stroke-width="${w}" stroke-linecap="round" stroke-linejoin="round"/>`;
+const K="#2b3138",R="#d7352b",Y="#ffc400",G="#8d98a5";
+const DIB={
+ caja: l("M75 45V28h50v17",K,9)+r(30,45,140,80,R,8)+r(30,70,140,8,K,0)+r(55,62,16,24,G)+r(129,62,16,24,G)+[55,78,101,124,147].map((x,i)=>r(x-8,95,14+i,22,G)).join(""),
+ destor: [50,80,110,140].map((x,i)=>r(x-4,30,8,60,G,2)+r(x-10,82,20,50,[R,Y,R,Y][i],9)).join(""),
+ pinza: [55,100,145].map(x=>l(`M${x-12} 130Q${x-16} 95 ${x+5} 70L${x+9} 30`,G,9)+l(`M${x+12} 130Q${x+16} 95 ${x-5} 70L${x-9} 30`,G,9)+l(`M${x-12} 130Q${x-14} 110 ${x-6} 95`,R,12)+l(`M${x+12} 130Q${x+14} 110 ${x+6} 95`,R,12)+c(x,70,5,K)).join(""),
+ vincha: l("M30 85Q100 30 170 85Q100 125 30 85Z",K,14)+r(72,62,56,48,Y,12)+c(100,86,17,"#fff")+c(100,86,8,"#fff6b0")+l("M100 45V22M70 52L55 34M130 52L145 34",Y,6),
+ llave: [55,95,135].map((x,i)=>l(`M${x} ${45+i*5}L${x+12} 112`,G,12)+l(`M${x-10} ${30+i*5}Q${x-14} 50 ${x} 50Q${x+12} 46 ${x+6} 30`,G,9)+c(x+13,120,13,G)+c(x+13,120,6,"#e9ebe6")).join(""),
+ martillo: l("M70 130L120 55",'#b97a3c',16)+l("M70 130L85 108",K,18)+l("M95 30L150 68",K,26),
+ cinta: r(50,35,90,90,Y,26)+c(95,80,24,K)+r(130,112,55,13,"#fff",1)+l("M140 112v7M152 112v7M164 112v7M176 112v7",K,2),
+ nivel: r(20,62,160,36,Y,5)+r(82,68,36,18,"#fff",9)+c(100,77,7,"#8fd14f")+c(42,80,8,K)+c(158,80,8,K),
+ taladro: r(50,42,100,45,"#1d6fd1",18)+r(88,75,34,55,K,8)+r(80,118,54,24,"#1d6fd1",5)+r(150,52,18,26,G)+l("M168 65h24",G,6),
+ amol: r(30,60,100,40,"#1f8a4c",16)+r(120,52,30,54,K,6)+c(150,112,30,G)+c(150,112,8,K)+l("M135 55V30",K,13)
+};
+const wa=t=>`https://wa.me/${WHATSAPP}?text=${encodeURIComponent(t)}`;
+const $=id=>document.getElementById(id);
+for(const [n,p,d,foto] of PRODUCTOS){
+  const precio="$"+p.toLocaleString("es-AR"), a=document.createElement("article"); a.className="p";
+  a.innerHTML=`<div class="foto">${foto?`<img src="${foto}" alt="${n}">`:`<svg viewBox="0 0 200 150" role="img" aria-label="${n}">${DIB[d]}</svg>`}</div><div class="info"><h3>${n}</h3><div class="precio">${precio}</div><a class="btn wa" target="_blank" rel="noopener">Pedir por WhatsApp</a></div>`;
+  a.querySelector("a").href=wa(`Hola Mile Herramientas, quiero: ${n} (${precio})`);
+  $("lista").append(a);
+}
+$("flota").href=wa("Hola Mile Herramientas, quiero consultar");
+
+$("intro").onclick=()=>$("intro").hidden=true;
+const sinTilde=t=>t.normalize("NFD").replace(/[\u0300-\u036f]/g,"").toLowerCase();
+$("buscar").oninput=e=>{for(const a of $("lista").children)a.hidden=!sinTilde(a.querySelector("h3").textContent).includes(sinTilde(e.target.value))};
+
+// ===== Comentarios =====
+let db=null;
+const leer=()=>{try{return JSON.parse(localStorage.getItem("coms"))||[]}catch(e){return[]}};
+function pintar(lista){
+  $("coms").replaceChildren(...(lista.length?lista:[{nombre:"",texto:"Todavía no hay comentarios. ¡Dejá el primero!"}]).map(x=>{
+    const d=document.createElement("div");d.className="com";
+    const b=document.createElement("strong");b.textContent=x.nombre;
+    const p=document.createElement("div");p.textContent=x.texto;d.append(b,p);return d}));
+}
+pintar(leer());
+(async()=>{try{
+  db=window.claude?await window.claude.use("db"):null;
+  if(db) db.collection("comentarios").orderBy("ts","desc").limit(50).onSnapshot(s=>pintar(s.docs.map(x=>x.data())),()=>{});
+}catch(e){db=null}})();
+$("f").addEventListener("submit",async e=>{
+  e.preventDefault();
+  const x={nombre:$("nombre").value.trim(),texto:$("texto").value.trim(),ts:Date.now()};
+  if(!x.nombre||!x.texto)return;
+  try{
+    if(db){await db.collection("comentarios").doc("c"+x.ts+Math.random().toString(36).slice(2,6)).set(x);$("aviso").textContent="¡Gracias! Comentario publicado."}
+    else{const t=[x,...leer()];try{localStorage.setItem("coms",JSON.stringify(t))}catch(_){}pintar(t);$("aviso").textContent="Guardado en este dispositivo."}
+    $("texto").value="";
+  }catch(err){$("aviso").textContent="No se pudo publicar. Mandanos tu comentario por WhatsApp."}
+});
+
+// ===== Perro salchicha y pelotita =====
+const perro=$("perro"),bola=$("pelota");
+let x=20,y=200,bx=innerWidth*.7,by=innerHeight*.6,lado=1,espera=0,antes=0;
+let activo=!matchMedia("(prefers-reduced-motion: reduce)").matches;
+const tirar=()=>{bx=20+Math.random()*Math.max(0,innerWidth-60);by=80+Math.random()*Math.max(0,innerHeight-170)};
+bola.addEventListener("click",tirar);
+function boton(){$("pausa").textContent=activo?"Pausar perrito":"Soltar perrito";perro.classList.toggle("quieto",!activo)}
+$("pausa").onclick=()=>{activo=!activo;boton()};boton();
+function paso(t){
+  const dt=Math.min((t-antes)/1000,.05);antes=t;
+  const dx=bx+13-(x+60+lado*48),dy=by+13-(y+40),dist=Math.hypot(dx,dy);
+  if(activo){
+    if(dist>12){
+      const v=Math.min(170*dt,dist);x+=dx/dist*v;y+=dy/dist*v;
+      if(Math.abs(bx+13-(x+60))>60)lado=bx+13>x+60?1:-1;
+      else if(Math.abs(dx)>2)x+=Math.sign(dx)*v*.5;
+    }else if((espera+=dt)>.6){espera=0;tirar()}
+  }
+  const giro=activo&&dist>12?Math.max(-30,Math.min(30,Math.atan2(dy,Math.abs(dx))*40)):0;
+  perro.style.transform=`translate(${x}px,${y}px) scaleX(${lado}) rotate(${giro}deg)`;
+  bola.style.transform=`translate(${bx}px,${by}px)`;
+  requestAnimationFrame(paso);
+}
+requestAnimationFrame(paso);
+</script>
+</body>
+</html>
