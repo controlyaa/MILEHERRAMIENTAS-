@@ -1,1 +1,70 @@
 
+<!doctype html><html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Mile Herramientas</title>
+<style>
+*{box-sizing:border-box}
+body{margin:0;font:16px/1.5 system-ui,sans-serif;background:#f2f2ef;color:#14161a;position:relative;overflow-x:hidden;padding-bottom:70px}
+header{background:#ffcb1f;padding:28px 18px}h1{font:52px/1.05 Impact,sans-serif;margin:0 0 10px;text-transform:uppercase}
+h2{margin:72px 0 16px}main{padding:0 12px 40px;max-width:900px;margin:auto}
+button,.btn{display:inline-block;border:0;border-radius:8px;padding:11px 14px;font:700 14px system-ui;background:#14161a;color:#fff;text-decoration:none}
+.wa{background:#1fbe5b;color:#04200d}
+.gr{display:grid;grid-template-columns:repeat(auto-fill,minmax(155px,1fr));gap:56px 10px;margin-bottom:56px}
+.it{background:#fff;border-radius:12px;padding:8px;display:flex;flex-direction:column;gap:6px;border-bottom:5px solid #ffcb1f}
+.foto{height:160px;display:flex;justify-content:center}.foto i{height:100%;background:url(1000035199.png) no-repeat}
+.it b{margin-top:auto;font-size:22px}
+input,textarea{width:100%;font:inherit;padding:12px;margin-bottom:8px;border:1px solid #bbb;border-radius:8px}
+.com{background:#fff;border-left:5px solid #ffcb1f;padding:10px;margin-top:8px}
+#intro{position:fixed;inset:0;z-index:50;background:#14161a;color:#fff;overflow:auto;padding:24px;text-align:center}
+#intro h1,.habla{color:#ffcb1f}
+#pista{position:absolute;left:0;top:0;width:100%;z-index:20;pointer-events:none}
+#pista>*{position:absolute;left:0;top:0}#perro{width:88px}#poli{width:140px}#gris{width:165px;overflow:visible}
+.ruta{position:absolute;left:0;width:100%;height:10px;background:#3a3e45;border-top:3px dashed #fff}
+#globo{background:#fff;border:3px solid #111;border-radius:16px;padding:4px 8px;font:700 13px cursive;width:180px;text-align:center}
+.p{transform-box:fill-box;transform-origin:50% 0;animation:paso .14s infinite alternate}@keyframes paso{from{rotate:-35deg}to{rotate:35deg}}
+#mano,#palo{transform-box:fill-box;transform-origin:0 100%;animation:paso .25s infinite alternate}
+.it.toc .foto{animation:sac .2s infinite alternate}@keyframes sac{from{rotate:-7deg}to{rotate:7deg}}
+</style></head><body>
+<div id="intro"><h1>Mile Herramientas</h1><button id="voz">🔊 Escuchar la historia</button> <button class="wa" id="entrar">Entrar</button>
+<p>Hola, soy Mile, y te voy a contar cómo empezó todo.</p>
+<p>Una tarde iba caminando por el centro de San Justo, sin apuro, y escuché unos pasitos atrás mío.</p>
+<p>Era un perro salchicha, largo como manguera, con olor a hamburguesa y cara de no haber hecho nada.</p>
+<p>Me lo llevé y le puse Enrique. Desde ese día controla la mercadería y opina de todo.</p>
+<p>Después comparé martillos, pinzas y cintas métricas hasta elegir las que usaría en mi casa.</p>
+<p>Y armé este lugar a mi manera, para que quede bien copado.</p>
+<p>Tengo la herramienta justa, te asesoro y te atiendo de diez. ¿Aleare? O sea: ¿entendiste?</p></div>
+<header><h1>Mile<br>Herramientas</h1><p>Todo para laburar. San Justo, La Matanza.</p><a class="btn wa" href="https://wa.me/5491168749897">WhatsApp 11 6874-9897</a></header>
+<main><h2>Herramientas</h2><div class="gr" id="lista"></div>
+<h2>Comentarios</h2><form id="f"><input id="nom" placeholder="Tu nombre" required><textarea id="txt" placeholder="Contanos cómo te atendimos" required></textarea><button>Publicar</button></form><div id="coms"></div>
+<h2>Dónde estamos</h2>
+<svg viewBox="0 0 400 220" width="100%"><path fill="#dfe6d8" d="M0 0h400v220H0z"/><path stroke="#fff" stroke-width="14" d="M0 55h400M0 165h400M90 0v220M300 0v220"/><path stroke="#ffcb1f" stroke-width="20" d="M0 210L400 20"/><circle cx="190" cy="85" r="18" fill="#d3261f"/><circle cx="190" cy="85" r="7" fill="#fff"/><text x="190" y="135" text-anchor="middle" font-weight="700">Mile Herramientas, San Justo</text></svg>
+</main>
+<div id="pista">
+<svg id="gris" viewBox="0 0 260 100"><path d="M6 76V57L30 45L62 41Q88 16 122 15H158Q180 17 204 43L240 49Q256 55 254 76Z" fill="#7d8692"/><path d="M73 41Q93 21 129 21V41ZM135 21Q174 20 192 42H135Z" fill="#0a0e15"/><g id="mano"><path d="M118 44L106 24M106 24l-10-8M106 24l-5-14M106 24l3-14M106 24l10-9" stroke="#d99a6c" stroke-width="7" stroke-linecap="round"/></g><g fill="#111" stroke="#ddd" stroke-width="6"><circle cx="60" cy="76" r="17"/><circle cx="204" cy="76" r="17"/></g></svg>
+<svg id="perro" viewBox="0 0 215 115"><path d="M34 52Q10 45 4 22Q25 35 46 42Z" fill="#8a4520"/><g stroke="#5b2a12" stroke-width="11" stroke-linecap="round"><path class="p" d="M50 76v26"/><path class="p" d="M68 78v24"/><path class="p" d="M120 78v24"/><path class="p" d="M138 74v28"/></g><path d="M30 56C32 38 58 40 88 45C120 50 130 14 165 17Q180 34 196 46Q198 57 166 58Q155 90 100 82Q30 90 30 56Z" fill="#9a5026"/><path d="M146 24Q120 45 138 70Q162 70 156 34Z" fill="#4a200d"/><circle cx="168" cy="31" r="4"/><path d="M174 58q18-18 38 0z" fill="#e59b3a"/><path d="M174 59h38v8h-38z" fill="#5b2a12"/><path d="M174 68h38q-19 18-38 0z" fill="#e59b3a"/></svg>
+<svg id="poli" viewBox="0 -20 240 120"><rect x="92" y="6" width="22" height="11" fill="#f22"/><rect x="116" y="6" width="22" height="11" fill="#27f"/><path d="M8 76V54L52 42L76 17H152L184 43L232 52V76Z" fill="#121a2b"/><path d="M80 22H112V43H58ZM118 22H149L176 43H118Z" fill="#a9d4f0"/><path d="M62 48h112v23H62z" fill="#fff"/><text x="118" y="65" text-anchor="middle" font-size="16" font-weight="700">POLICÍA</text><g id="palo"><path d="M146 40L172 20" stroke="#24468c" stroke-width="10"/><path d="M172 20L196-10" stroke="#111" stroke-width="8"/></g><g fill="#111" stroke="#ddd" stroke-width="6"><circle cx="54" cy="76" r="17"/><circle cx="186" cy="76" r="17"/></g></svg>
+<div id="globo">¡Vení, Enrique, acá tenés el Chicho!</div></div>
+<script>
+const $=s=>document.querySelector(s),todos=s=>document.querySelectorAll(s);
+const P=[['Caja de herramientas',40000,8,108,303,392,'Para llevar y ordenar todo.'],['Destornilladores',25000,322,108,314,392,'Puntas planas y en cruz.'],['Pinza',30000,649,108,257,392,'Para sujetar, doblar y cortar.'],['Vincha con luz LED',12000,919,108,293,392,'Luz y manos libres.'],['Llaves combinadas',28000,1226,108,303,392,'Varias medidas.'],['Martillo',9000,8,604,296,404,'Para clavar y sacar clavos.'],['Cinta métrica 5 m',6500,318,604,288,404,'Para medir obra y muebles.'],['Nivel',8000,619,604,264,404,'Para que todo quede derecho.'],['Taladro 600 W',85000,907,604,303,404,'Para perforar.'],['Amoladora 900 W',70000,1222,604,307,404,'Para cortar y desbastar.']];
+for(const [n,p,x,y,w,h,info] of P){const d=document.createElement('div');d.className='it';d.innerHTML=`<div class="foto"><i style="aspect-ratio:${w}/${h};background-size:${153600/w}% ${102400/h}%;background-position:${100*x/(1536-w)}% ${100*y/(1024-h)}%"></i></div><strong>${n}</strong><small>${info}</small><b>$${p.toLocaleString('es-AR')}</b><a class="btn wa" href="https://wa.me/5491168749897?text=${encodeURIComponent('Hola Mile, quiero: '+n)}">Pedir</a>`;$('#lista').append(d)}
+$('#f').onsubmit=e=>{e.preventDefault();const d=document.createElement('div');d.className='com';d.textContent=$('#nom').value+': '+$('#txt').value;$('#coms').prepend(d);e.target.reset()};
+$('#voz').onclick=()=>{if(!window.speechSynthesis)return;speechSynthesis.cancel();todos('#intro p').forEach(p=>{const m=new SpeechSynthesisUtterance(p.textContent);m.lang='es-AR';m.onstart=()=>{p.className='habla';p.scrollIntoView({block:'center'})};m.onend=()=>p.className='';speechSynthesis.speak(m)})};
+let on=false,sigue=true,u=0,L=0,ant=0,R='';
+$('#entrar').onclick=()=>{window.speechSynthesis&&speechSynthesis.cancel();$('#intro').remove();on=true};
+addEventListener('touchstart',()=>{if(on)sigue=false});
+const abajo=e=>e.getBoundingClientRect().bottom+scrollY;
+function calles(){const f={};todos('.it').forEach(c=>f[c.offsetTop]=abajo(c)+40);const y=[abajo($('header'))+55,...Object.values(f),abajo($('main'))-8];
+if(y.join()!==R){R=y.join();todos('.ruta').forEach(e=>e.remove());y.forEach(v=>{const d=document.createElement('div');d.className='ruta';d.style.top=v-8+'px';document.body.append(d)})}return y}
+function pon(id,x,y,d,h,v=true){const e=$(id);e.style.transform=`translate(${x}px,${y-h}px) scaleX(${d})`;e.style.visibility=v?'visible':'hidden'}
+function paso(t){const dt=Math.min(.05,(t-ant)/1000);ant=t;const y=calles(),w=document.body.clientWidth;
+if(on)u+=dt/(L?2.2:4);if(u>=1){u=0;L=(L+1)%y.length}L%=y.length;
+const Y=y[L],d=L%2?-1:1,X=(p,a)=>d>0?p:w-p-a;
+if(on&&sigue)scrollTo(0,scrollY+(Y-innerHeight*.65-scrollY)*.08);
+if(L===0){const g=w-175,q=Math.min(1,u/.85),pp=-200+q*(g+230),z=Math.max(0,u-.85)/.15,c=Math.min(g,pp+110)+z*z*260;
+pon('#gris',X(c,165),Y,d,63);pon('#perro',X(pp,88),Y-Math.abs(Math.sin(u*48))*4,d,47,u<.85);pon('#poli',X(pp-170+z*330,140),Y,d,70);
+$('#globo').style.cssText=`visibility:${u>.25&&u<.85?'visible':'hidden'};transform:translate(${Math.max(4,Math.min(X(c,165),w-184))}px,${Y-125}px)`}
+else{const pp=-180+u*(w+430);pon('#gris',X(pp,165),Y,d,63);pon('#poli',X(pp-190,140),Y,d,70);pon('#perro',0,Y,1,47,false);$('#globo').style.visibility='hidden'}
+const a=$('#gris').getBoundingClientRect();
+todos('.it').forEach(c=>{const r=c.getBoundingClientRect();c.classList.toggle('toc',on&&Math.abs(r.bottom+scrollY+40-Y)<6&&a.right>r.left&&a.left<r.right)});
+requestAnimationFrame(paso)}
+requestAnimationFrame(paso);
+</script></body></html>
